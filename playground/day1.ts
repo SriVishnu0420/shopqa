@@ -1,4 +1,4 @@
-const   ProductName = "SuperWidget";
+const   ProductName = "DWC_W1";
 const   ProductPrice = 19.99;
 const INstock = true;
 let TAX = ProductPrice * 0.08;
