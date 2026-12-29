@@ -18,6 +18,7 @@
   "homepage": "https://github.com/SriVishnu0420/shopqa#readme",
   "devDependencies": {
     "@playwright/test": "^1.66.1",
-    "@types/node": "^26.6.12"
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16"
   }
 }
